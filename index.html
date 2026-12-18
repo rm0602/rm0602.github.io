@@ -391,6 +391,23 @@ body::before,body::after{filter:blur(48px);opacity:1}
 /* real refraction where the browser allows it (Chromium); others keep the plain blur above */
 .header{backdrop-filter:blur(22px) saturate(190%) url(#lg-refract)}
 .x-btn,.x-lens-chips button,.qa-launcher{backdrop-filter:blur(12px) saturate(190%) url(#lg-refract)}
+
+/* v7: night palette = the day palette after dark. Warm graphite, cream text, one muted steel blue and one lamp-amber. No purple or neon glow. */
+:root[data-theme=dark]{--bg:#14110d;--surface:#1f1a14;--paper:#1f1a14;--text:#f2e9d8;--ink:#f2e9d8;--muted:#b9ae99;--border:rgba(242,233,216,.14);--purple:#a6c1d8;--accent:#a6c1d8;--hot:#e6c892;--pen:#a6c1d8;--blue:#2c3b49;--blue2:#6f93b3;--butter:#3a2e1f;--lime:#2c3b49;--panel:#1a1510;--purple-soft:#26323e;--g-bg:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,240,215,.26),rgba(255,240,215,0) 70%),linear-gradient(145deg,rgba(255,240,215,.11),rgba(255,240,215,.025));--g-brd:rgba(255,240,215,.2);--g-sh:0 26px 60px -22px rgba(0,0,0,.75),inset 2px 2px 1px -1px rgba(255,240,215,.42),inset -2px -2px 1px -1px rgba(255,240,215,.14),inset 0 0 26px rgba(255,240,215,.04);--g-tint:rgba(255,240,215,.07);--o1:#35597a;--o2:#b57d3e;--o3:#35597a;--hdr:rgba(24,19,14,.45)}
+:root[data-theme=dark] body{background:radial-gradient(60vmax 42vmax at 6% 0%,#1f2e3b,transparent 70%),radial-gradient(50vmax 40vmax at 98% 35%,#34250f,transparent 70%),linear-gradient(165deg,#0f0d0a,#17130e 60%,#0e0c09);background-attachment:fixed}
+:root[data-theme=dark] body::before,:root[data-theme=dark] body::after{opacity:.42}
+:root[data-theme=dark] .x-word{color:#f2e9d8;text-shadow:0 2px 24px rgba(230,200,146,.18)}
+:root[data-theme=dark] .x-hl{background:linear-gradient(transparent 62%,rgba(111,147,179,.4) 62% 92%,transparent 92%)}
+:root[data-theme=dark] .x-stage{background:linear-gradient(90deg,rgba(214,170,110,.2) 50%,rgba(111,147,179,.24) 50%)!important}
+:root[data-theme=dark] .x-stage::before{color:#ead3a6}:root[data-theme=dark] .x-stage::after{color:#b4cde2}
+:root[data-theme=dark] .x-proof-grid>div:nth-child(2){background:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,240,215,.22),transparent 70%),linear-gradient(145deg,rgba(111,147,179,.42),rgba(111,147,179,.1))!important}
+:root[data-theme=dark] .x-proof-grid>div:nth-child(4){background:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,240,215,.22),transparent 70%),linear-gradient(145deg,rgba(214,160,90,.4),rgba(214,160,90,.09))!important}
+:root[data-theme=dark] .x-btn-primary,:root[data-theme=dark] .x-lens-chips button.active,:root[data-theme=dark] .button.primary,:root[data-theme=dark] .header .header-contact{background:radial-gradient(circle 90px at var(--mx,25%) var(--my,0%),rgba(255,255,255,.55),transparent 70%),linear-gradient(145deg,#efdab0,#d6b57a)!important;color:#1a140b!important;box-shadow:0 12px 30px -12px rgba(214,170,100,.45),inset 1px 1px 1px rgba(255,255,255,.6)!important}
+:root[data-theme=dark] .tags span{color:var(--ink)}
+:root[data-theme=dark] .contact-section{background:linear-gradient(160deg,rgba(111,147,179,.3),rgba(181,125,62,.28))!important;--text:#f2e9d8;--muted:#cfc4ad;--ink:#f2e9d8;--purple:#f2e9d8;color:#f2e9d8}
+:root[data-theme=dark] .x-logo{box-shadow:0 6px 18px -6px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,240,215,.3)}
+:root[data-theme=dark] .project-dialog::backdrop{background:rgba(10,8,5,.5)}
+:root[data-theme=dark] .x-video{background:linear-gradient(160deg,#2a3947,#1b232d)}
 </style>
 
 </head>
