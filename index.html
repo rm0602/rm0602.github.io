@@ -359,10 +359,43 @@ body::after{width:50vmax;height:50vmax;right:-14vmax;top:30vh;background:radial-
 .button.primary{background:linear-gradient(135deg,rgba(31,42,55,.92),rgba(31,42,55,.78))!important;color:#fff!important;border:1px solid rgba(255,255,255,.2)!important;border-radius:999px;box-shadow:var(--g-sh)}
 :root[data-theme=dark] .button.primary{background:linear-gradient(135deg,rgba(156,199,236,.92),rgba(110,160,220,.82))!important;color:#0c1426!important}
 .contact-section .text-link,.contact-section a{color:inherit}
+
+/* v6: liquid glass. Clearer, more refractive glass: bright specular rim, a highlight that follows the pointer, vivid light behind it, floating pill header. */
+:root{--g-bg:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,255,255,.75),rgba(255,255,255,0) 70%),linear-gradient(145deg,rgba(255,255,255,.5),rgba(255,255,255,.16));--g-brd:rgba(255,255,255,.7);--g-sh:0 24px 60px -20px rgba(45,85,150,.38),0 2px 8px rgba(45,85,150,.1),inset 2px 2px 1px -1px rgba(255,255,255,.98),inset -2px -2px 1px -1px rgba(255,255,255,.6),inset 0 0 26px rgba(255,255,255,.3);--g-blur:blur(16px) saturate(190%) brightness(1.04);--o1:#59a8f5;--o2:#ffc58a;--o3:#b9a6ff;--hdr:rgba(255,255,255,.4)}
+:root[data-theme=dark]{--g-bg:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,255,255,.28),rgba(255,255,255,0) 70%),linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.03));--g-brd:rgba(255,255,255,.28);--g-sh:0 26px 60px -20px rgba(0,0,0,.7),inset 2px 2px 1px -1px rgba(255,255,255,.5),inset -2px -2px 1px -1px rgba(255,255,255,.18),inset 0 0 26px rgba(255,255,255,.06);--o1:#2f6df0;--o2:#8a4ff0;--o3:#18a0d8;--hdr:rgba(20,30,56,.4)}
+:root:not([data-theme=dark]) body{background:radial-gradient(60vmax 40vmax at 12% 8%,#cfe6ff,transparent 70%),radial-gradient(50vmax 40vmax at 92% 22%,#ffe2bd,transparent 70%),radial-gradient(55vmax 45vmax at 70% 95%,#dcd2ff,transparent 70%),linear-gradient(160deg,#f7efe0,#e8f1fc 60%,#f6ecdd);background-attachment:fixed}
+:root[data-theme=dark] body{background:radial-gradient(60vmax 40vmax at 10% 5%,#14357a,transparent 70%),radial-gradient(50vmax 40vmax at 95% 30%,#3a1f78,transparent 70%),linear-gradient(160deg,#080e1f,#0e1a38 60%,#0a1228);background-attachment:fixed}
+body::before,body::after{filter:blur(48px);opacity:1}
+:root[data-theme=dark] body::before,:root[data-theme=dark] body::after{opacity:.7}
+.x-paper,.x-flag,.x-proof-grid>div,.project-card,.recognition-grid article,.contact-resume,.project-dialog,.qa-panel{border-radius:30px!important}
+.x-kicker,.x-btn,.x-lens-chips button,.x-tour a,.tags span,.button.primary,.qa-launcher,.header-contact{border-radius:999px!important}
+.x-btn,.x-lens-chips button,.qa-launcher{background:var(--g-bg)!important}
+.x-btn-primary,.x-lens-chips button.active,.button.primary,.header .header-contact{background:radial-gradient(circle 90px at var(--mx,25%) var(--my,0%),rgba(255,255,255,.35),transparent 70%),linear-gradient(145deg,rgba(40,70,120,.95),rgba(20,38,72,.9))!important;color:#fff!important;box-shadow:0 12px 30px -10px rgba(20,40,90,.55),inset 1px 1px 1px rgba(255,255,255,.45),inset -1px -1px 1px rgba(255,255,255,.12)!important}
+:root[data-theme=dark] .x-btn-primary,:root[data-theme=dark] .x-lens-chips button.active,:root[data-theme=dark] .button.primary,:root[data-theme=dark] .header .header-contact{background:radial-gradient(circle 90px at var(--mx,25%) var(--my,0%),rgba(255,255,255,.55),transparent 70%),linear-gradient(145deg,rgba(150,200,255,.95),rgba(100,150,240,.9))!important;color:#07122a!important}
+/* floating pill header */
+.header{-webkit-backdrop-filter:blur(22px) saturate(190%);position:sticky;top:12px;width:min(1240px,calc(100% - 28px));margin:12px auto 0;border-radius:999px!important;border:1px solid var(--g-brd)!important;background:var(--g-bg)!important;padding-left:clamp(16px,2.4vw,30px)!important;padding-right:clamp(10px,1.6vw,18px)!important;box-shadow:var(--g-sh)!important}
+.header .wordmark,.header .desktop-nav a{text-shadow:none}
+/* sleeker details */
+.x-split{background:transparent!important;border-bottom:0;margin-top:-76px;padding-top:112px;-webkit-backdrop-filter:none;backdrop-filter:none}
+.x-stage{border-radius:240px 240px 28px 28px!important;border:1px solid var(--g-brd)!important;border-bottom:1px solid var(--g-brd)!important;margin-bottom:56px}
+.x-stage canvas{border-radius:240px 240px 28px 28px}
+.x-proof-grid>div{padding:26px 24px}
+.x-proof-grid>div:nth-child(2){background:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,255,255,.7),transparent 70%),linear-gradient(145deg,rgba(110,175,245,.55),rgba(110,175,245,.18))!important}
+.x-proof-grid>div:nth-child(4){background:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,255,255,.7),transparent 70%),linear-gradient(145deg,rgba(255,196,130,.6),rgba(255,196,130,.2))!important}
+:root[data-theme=dark] .x-proof-grid>div:nth-child(2){background:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,255,255,.25),transparent 70%),linear-gradient(145deg,rgba(60,120,240,.5),rgba(40,70,150,.2))!important}
+:root[data-theme=dark] .x-proof-grid>div:nth-child(4){background:radial-gradient(circle 170px at var(--mx,16%) var(--my,-8%),rgba(255,255,255,.25),transparent 70%),linear-gradient(145deg,rgba(140,90,240,.5),rgba(70,40,150,.2))!important}
+.project-card,.x-flag{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.project-card:hover,.x-flag:hover{transform:translateY(-6px) scale(1.01)}
+.x-logo{box-shadow:0 6px 18px -6px rgba(30,60,120,.4),inset 0 0 0 1px rgba(255,255,255,.6)}
+.contact-section{border-radius:44px 44px 0 0}
+/* real refraction where the browser allows it (Chromium); others keep the plain blur above */
+.header{backdrop-filter:blur(22px) saturate(190%) url(#lg-refract)}
+.x-btn,.x-lens-chips button,.qa-launcher{backdrop-filter:blur(12px) saturate(190%) url(#lg-refract)}
 </style>
 
 </head>
-<body><div class="x-progress" aria-hidden="true"></div>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="lg-refract" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".012 .02" numOctaves="2" seed="4" result="n"/><feGaussianBlur in="n" stdDeviation="2" result="nb"/><feDisplacementMap in="SourceGraphic" in2="nb" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div class="x-progress" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><a class="wordmark wordmark-puzzle" href="#home" aria-label="Ryan Morla home"><span class="wordmark-final">r.morla</span><svg class="wordmark-puzzle-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><clipPath id="wordmark-piece-0" clipPathUnits="objectBoundingBox"><path d="M0 0 L0.142857 0 L0.142857 .32 C0.142857 .40 0.197857 .36 0.197857 .50 C0.197857 .64 0.142857 .60 0.142857 .68 L0.142857 1 L0 1 L0 0 Z"/></clipPath><clipPath id="wordmark-piece-1" clipPathUnits="objectBoundingBox"><path d="M0.142857 0 L0.285714 0 L0.285714 .32 C0.285714 .40 0.230714 .36 0.230714 .50 C0.230714 .64 0.285714 .60 0.285714 .68 L0.285714 1 L0.142857 1 L0.142857 .68 C0.142857 .60 0.197857 .64 0.197857 .50 C0.197857 .36 0.142857 .40 0.142857 .32 L0.142857 0 Z"/></clipPath><clipPath id="wordmark-piece-2" clipPathUnits="objectBoundingBox"><path d="M0.285714 0 L0.428571 0 L0.428571 .32 C0.428571 .40 0.483571 .36 0.483571 .50 C0.483571 .64 0.428571 .60 0.428571 .68 L0.428571 1 L0.285714 1 L0.285714 .68 C0.285714 .60 0.230714 .64 0.230714 .50 C0.230714 .36 0.285714 .40 0.285714 .32 L0.285714 0 Z"/></clipPath><clipPath id="wordmark-piece-3" clipPathUnits="objectBoundingBox"><path d="M0.428571 0 L0.571429 0 L0.571429 .32 C0.571429 .40 0.516429 .36 0.516429 .50 C0.516429 .64 0.571429 .60 0.571429 .68 L0.571429 1 L0.428571 1 L0.428571 .68 C0.428571 .60 0.483571 .64 0.483571 .50 C0.483571 .36 0.428571 .40 0.428571 .32 L0.428571 0 Z"/></clipPath><clipPath id="wordmark-piece-4" clipPathUnits="objectBoundingBox"><path d="M0.571429 0 L0.714286 0 L0.714286 .32 C0.714286 .40 0.769286 .36 0.769286 .50 C0.769286 .64 0.714286 .60 0.714286 .68 L0.714286 1 L0.571429 1 L0.571429 .68 C0.571429 .60 0.516429 .64 0.516429 .50 C0.516429 .36 0.571429 .40 0.571429 .32 L0.571429 0 Z"/></clipPath><clipPath id="wordmark-piece-5" clipPathUnits="objectBoundingBox"><path d="M0.714286 0 L0.857143 0 L0.857143 .32 C0.857143 .40 0.802143 .36 0.802143 .50 C0.802143 .64 0.857143 .60 0.857143 .68 L0.857143 1 L0.714286 1 L0.714286 .68 C0.714286 .60 0.769286 .64 0.769286 .50 C0.769286 .36 0.714286 .40 0.714286 .32 L0.714286 0 Z"/></clipPath><clipPath id="wordmark-piece-6" clipPathUnits="objectBoundingBox"><path d="M0.857143 0 L1 0 L1 1 L0.857143 1 L0.857143 .68 C0.857143 .60 0.802143 .64 0.802143 .50 C0.802143 .36 0.857143 .40 0.857143 .32 L0.857143 0 Z"/></clipPath></defs></svg><span class="wordmark-piece" aria-hidden="true" style="clip-path:url(#wordmark-piece-0);--piece-delay:0.00s;--piece-x:-17px;--piece-tilt:-18deg;--piece-origin:7.143% 50%">r.morla</span><span class="wordmark-piece" aria-hidden="true" style="clip-path:url(#wordmark-piece-1);--piece-delay:0.16s;--piece-x:12px;--piece-tilt:15deg;--piece-origin:21.429% 50%">r.morla</span><span class="wordmark-piece" aria-hidden="true" style="clip-path:url(#wordmark-piece-2);--piece-delay:0.32s;--piece-x:-10px;--piece-tilt:-12deg;--piece-origin:35.714% 50%">r.morla</span><span class="wordmark-piece" aria-hidden="true" style="clip-path:url(#wordmark-piece-3);--piece-delay:0.48s;--piece-x:14px;--piece-tilt:18deg;--piece-origin:50.000% 50%">r.morla</span><span class="wordmark-piece" aria-hidden="true" style="clip-path:url(#wordmark-piece-4);--piece-delay:0.64s;--piece-x:-12px;--piece-tilt:-16deg;--piece-origin:64.286% 50%">r.morla</span><span class="wordmark-piece" aria-hidden="true" style="clip-path:url(#wordmark-piece-5);--piece-delay:0.80s;--piece-x:9px;--piece-tilt:10deg;--piece-origin:78.571% 50%">r.morla</span><span class="wordmark-piece" aria-hidden="true" style="clip-path:url(#wordmark-piece-6);--piece-delay:0.96s;--piece-x:-8px;--piece-tilt:-14deg;--piece-origin:92.857% 50%">r.morla</span></a><nav class="desktop-nav" aria-label="Main navigation"><a href="#work">HandSway</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#about">About</a></nav><div class="header-actions"><div class="theme-control"><button class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Switch color theme"><span aria-hidden="true">◐</span></button><span class="theme-caption">Day/Night mode</span></div><a class="header-contact" href="#contact">Let’s connect <span>↗</span></a><button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button></div><nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile navigation"><a href="#work">HandSway</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main id="main">
@@ -1007,6 +1040,18 @@ resumeDialog.addEventListener('close', () => {
     if (!still) requestAnimationFrame(frame);
   }
   if (still) { frame(performance.now()); } else requestAnimationFrame(frame);
+})();
+</script>
+<script>
+/* liquid glass: the specular highlight follows the pointer */
+(() => {
+  const sel = '.x-paper,.x-flag,.x-proof-grid>div,.project-card,.recognition-grid article,.x-kicker,.x-btn,.x-lens-chips button,.contact-resume,.qa-launcher,.header,.x-tour a,.project-dialog,.qa-panel,.button.primary,.header-contact';
+  let raf = 0;
+  addEventListener('pointermove', e => {
+    const el = e.target.closest && e.target.closest(sel);
+    if (!el || raf) return;
+    raf = requestAnimationFrame(() => { raf = 0; const r = el.getBoundingClientRect(); el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
+  }, { passive: true });
 })();
 </script>
 </body></html>
